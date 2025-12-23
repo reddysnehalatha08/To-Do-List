@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple To-Do List</title>
+
+
+
+ <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+   
+<div class="box">
+  <h2>To-Do List📋✍🏻</h2>
+
+  <input type="text" id="taskInput" placeholder="Type a task...">
+  <button onclick="addTask()">Add</button>
+
+  <ul id="taskList"></ul>
+
+  <div class="footer-btns">
+    <button onclick="clearCompleted()">Clear Completed</button>
+    <button onclick="clearAll()">Clear All</button>
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
